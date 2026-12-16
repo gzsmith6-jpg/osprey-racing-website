@@ -387,6 +387,12 @@
             informationMenuToggle.setAttribute('aria-label', 'Open information menu');
         }
 
+        informationMenu.addEventListener('click', event => {
+            if (event.target instanceof Element && event.target.closest('a, button')) {
+                closeInformationMenu();
+            }
+        });
+
         document.addEventListener('click', event => {
             if (!informationMenu.hidden &&
                 !informationMenu.contains(event.target) &&

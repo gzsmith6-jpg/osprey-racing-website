@@ -166,23 +166,6 @@
                 </div>
                 <button class="support-us-card" id="support-us-button" type="button" aria-haspopup="dialog" aria-controls="support-dialog">Support Us</button>
             </div>
-            <dialog class="process-dialog" id="support-dialog" aria-labelledby="support-dialog-title">
-                <div class="process-dialog-header">
-                    <h2 id="support-dialog-title">Support Osprey Racing</h2>
-                    <button class="process-dialog-close" type="button" aria-label="Close support details">&times;</button>
-                </div>
-                <img class="support-dialog-image" data-media-path="support-us-team.png" alt="Osprey Racing team gathered around their Formula SAE car" loading="lazy" decoding="async">
-                <div class="support-dialog-copy">
-                    <p class="support-dialog-lead">By supporting Osprey Racing, your contribution directly funds:</p>
-                    <ul>
-                        <li><strong>Advanced Materials &amp; Cutting-Edge Components:</strong> Purchasing high-performance parts, composites, and precision hardware needed to build the race car.</li>
-                        <li><strong>Manufacturing &amp; Fabrication:</strong> Covering costs for specialized machining, prototyping, and raw materials to turn student designs into physical reality.</li>
-                        <li><strong>Team Operations &amp; Competition:</strong> Funding essential equipment, testing, and logistics so the team can bring their car to life and compete.</li>
-                    </ul>
-                </div>
-                <a class="support-dialog-donate" href="https://gift.unf.edu/campaign/788578/donate" target="_blank" rel="noopener noreferrer">Donate to Osprey Racing</a>
-                <p class="support-dialog-guidance">Under “I’d like to support,” click <strong>CCEC</strong>, then click <strong>Osprey Racing</strong>.</p>
-            </dialog>
             <dialog class="process-dialog" id="process-dialog" aria-labelledby="process-dialog-title">
                 <div class="process-dialog-header">
                     <h2 id="process-dialog-title"></h2>
@@ -216,6 +199,24 @@
             </div>
         </section>
     </div>
+
+    <dialog class="process-dialog" id="support-dialog" aria-labelledby="support-dialog-title">
+        <div class="process-dialog-header">
+            <h2 id="support-dialog-title">Support Osprey Racing</h2>
+            <button class="process-dialog-close" type="button" aria-label="Close support details">&times;</button>
+        </div>
+        <img class="support-dialog-image" data-media-path="support-us-team.png" alt="Osprey Racing team gathered around their Formula SAE car" loading="lazy" decoding="async">
+        <div class="support-dialog-copy">
+            <p class="support-dialog-lead">By supporting Osprey Racing, your contribution directly funds:</p>
+            <ul>
+                <li><strong>Advanced Materials &amp; Cutting-Edge Components:</strong> Purchasing high-performance parts, composites, and precision hardware needed to build the race car.</li>
+                <li><strong>Manufacturing &amp; Fabrication:</strong> Covering costs for specialized machining, prototyping, and raw materials to turn student designs into physical reality.</li>
+                <li><strong>Team Operations &amp; Competition:</strong> Funding essential equipment, testing, and logistics so the team can bring their car to life and compete.</li>
+            </ul>
+        </div>
+        <a class="support-dialog-donate" href="https://gift.unf.edu/campaign/788578/donate" target="_blank" rel="noopener noreferrer">Donate to Osprey Racing</a>
+        <p class="support-dialog-guidance">Under “I’d like to support,” click <strong>CCEC</strong>, then click <strong>Osprey Racing</strong>.</p>
+    </dialog>
 
     <!-- TAB 2: About Us -->
     <div id="tab-about" class="tab-panel">
@@ -617,7 +618,7 @@
     <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/TrackballControls.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/loaders/GLTFLoader.js"></script>
 
-    <script src="script.js?v=20261215-d14-aero-model"></script>
+    <script src="script.js?v=20261215-menu-dialog-fix"></script>
     <script src="newsletter.js?v=20261214-newsletter-covers-v3"></script>
 </body>
 </html>
