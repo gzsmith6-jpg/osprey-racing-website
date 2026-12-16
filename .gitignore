@@ -1,0 +1,42 @@
+# Wrangler local state and caches
+worker/.wrangler/
+.cache/
+**/.cache/
+
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Environment files and local Worker secrets
+.env
+.env.*
+.dev.vars
+.dev.vars.*
+**/.env
+**/.env.*
+**/.dev.vars
+**/.dev.vars.*
+
+# Credential and private-key files
+**/*credentials*
+**/*secret*
+**/*.pem
+**/*.key
+**/*.p12
+**/*.pfx
+**/*.p8
+**/id_rsa
+**/id_ed25519
+
+# Temporary files and logs
+*.tmp
+*.temp
+*.log
+*.swp
+*.swo
+tmp/
+temp/
+
+# macOS metadata
+.DS_Store
+**/.DS_Store
